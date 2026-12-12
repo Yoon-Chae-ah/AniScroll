@@ -12,6 +12,7 @@
 - The app logo on the More and About screens is now clipped to a circle, so its square black background no longer appears in light mode.
 - Profile: the More and Profile screens now share the same identity state, persistence failures are shown accurately, and the Profile screen handles Scaffold insets correctly.
 - Chat: a failed send now leaves the composer text in place so it can be retried without retyping.
+- Extensions: the APK is now staged off the main thread during install, so installing an extension no longer risks freezing the app on slower storage, and a late or duplicate installer result can no longer mark the wrong extension as installed.
 
 ## [1.2.0] - 2026-12-05
 
