@@ -12,6 +12,9 @@
 - The app logo on the More and About screens is now clipped to a circle, so its square black background no longer appears in light mode.
 - Profile: the More and Profile screens now share the same identity state, persistence failures are shown accurately, and the Profile screen handles Scaffold insets correctly.
 - Chat: a failed send now leaves the composer text in place so it can be retried without retyping.
+- Anime extensions: incognito mode now applies to playback, history, progress, sync, and Discord RPC for the selected extension.
+- Online novel extensions: chapter images with relative, protocol-relative, or lazy-loaded URLs now resolve correctly, using the extension's referer and user agent when available.
+- Background services: downloads, OCR, extension installation, and Discord RPC now handle Android's `dataSync` foreground-service timeout and start failures without crashing.
 
 ## [1.2.0] - 2026-12-05
 
